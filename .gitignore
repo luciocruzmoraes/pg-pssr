@@ -1,0 +1,8 @@
+# Dados brutos da UFRN: arquivos grandes, com nomes/SIAPE de docentes e notas de discentes.
+# Baixe com: python baixar_dados.py
+GeneticAlgorithmsSchedullingProblem-main/data_ufrn/bruto/
+GeneticAlgorithmsSchedullingProblem-main/data_ufrn/catalogo/
+__pycache__/
+*.pyc
+.venv/
+.env

@@ -1,0 +1,45 @@
+{
+  "arms": [
+    {
+      "arm": "estatico",
+      "n": 30,
+      "n_valid": 30,
+      "median_C": 98.0,
+      "median_coenroll": 188.5,
+      "hit_rate": 1.0,
+      "mean_restricted": 300.03333333333336,
+      "median_seconds": 0.6081429500009108
+    },
+    {
+      "arm": "heuristico",
+      "n": 30,
+      "n_valid": 30,
+      "median_C": 98.0,
+      "median_coenroll": 206.0,
+      "hit_rate": 1.0,
+      "mean_restricted": 2298.266666666667,
+      "median_seconds": 0.5670406499975797
+    },
+    {
+      "arm": "reforco_uniforme",
+      "n": 30,
+      "n_valid": 30,
+      "median_C": 120.0,
+      "median_coenroll": 77.0,
+      "hit_rate": 1.0,
+      "mean_restricted": 2646.8333333333335,
+      "median_seconds": 0.564745400000902
+    },
+    {
+      "arm": "pg_pssr_ridge",
+      "n": 30,
+      "n_valid": 30,
+      "median_C": 120.0,
+      "median_coenroll": 77.0,
+      "hit_rate": 1.0,
+      "mean_restricted": 2658.5666666666666,
+      "median_seconds": 0.5582257499991101
+    }
+  ],
+  "elapsed_seconds": 72.49419699999999
+}

@@ -1,0 +1,42 @@
+4300 componentes na amostra
+  100/4300 (18s)
+  200/4300 (29s)
+  300/4300 (41s)
+  400/4300 (66s)
+  500/4300 (84s)
+  600/4300 (97s)
+  700/4300 (113s)
+  800/4300 (151s)
+  1000/4300 (202s)
+  1100/4300 (221s)
+  1200/4300 (248s)
+  1300/4300 (267s)
+  1600/4300 (320s)
+  1700/4300 (340s)
+  2000/4300 (385s)
+  2200/4300 (434s)
+  2300/4300 (446s)
+  2400/4300 (457s)
+  2500/4300 (465s)
+  2700/4300 (484s)
+  2800/4300 (494s)
+  2900/4300 (506s)
+  3000/4300 (521s)
+  3100/4300 (535s)
+  3400/4300 (596s)
+  3500/4300 (611s)
+  3600/4300 (632s)
+  3800/4300 (645s)
+  3900/4300 (651s)
+  4000/4300 (660s)
+  4200/4300 (671s)
+  4300/4300 (677s)
+
+640 componentes sem ponto de teste avaliavel (listados em componentes_sem_ponto_avaliavel.csv)
+
+linhas supervisionadas: treino 17,536 | teste 10,193
+modelos agrupados reajustados em 33 origens de previsao
+
+resultados em <pacote>\GeneticAlgorithmsSchedullingProblem-main\data_ufrn\resultados_53_reproduzido\resultados_por_componente.csv
+tempo total: 814s
+exit 0

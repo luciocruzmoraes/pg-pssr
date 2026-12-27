@@ -1,0 +1,14 @@
+[ok] Etapa 1 · amostra estratificada: 4300 linhas, colunas textuais iguais, numéricas iguais (tolerância 1e-09)
+[ok] Etapa 1 · erros por componente e método: 18300 linhas, colunas textuais iguais, numéricas iguais (tolerância 1e-06)
+[ok] Etapa 1 · ranks médios (MAE): 25 linhas, colunas textuais iguais, numéricas iguais (tolerância 1e-09)
+[ok] Etapa 1 · ranks a partir dos resultados originais: 25 linhas, colunas textuais iguais, numéricas iguais (tolerância 1e-09)
+[ok] Piloto · resultados.csv: 120 linhas (sem a coluna de tempo de relógio)
+[ok] Piloto · solucoes.csv: 4800 linhas
+[ok] Piloto · turmas_previsoes.csv: 40 linhas
+[ok] Piloto · treino_ridge.csv: 30171 linhas
+
+Tudo confere.
+mae máx dif abs 1.1368683772161603e-13 | métodos com dif: ['random_forest']
+rmse máx dif abs 5.684341886080802e-14 | métodos com dif: ['random_forest']
+mape máx dif abs 1.8189894035458565e-12 | métodos com dif: ['random_forest']
+mase máx dif abs 6.661338147750939e-15 | métodos com dif: ['random_forest']

@@ -1,0 +1,45 @@
+{
+  "arms": [
+    {
+      "arm": "estatico",
+      "n": 30,
+      "n_valid": 0,
+      "median_C": null,
+      "median_coenroll": null,
+      "hit_rate": 0.0,
+      "mean_restricted": 6000.0,
+      "median_seconds": 0.8103738499994506
+    },
+    {
+      "arm": "heuristico",
+      "n": 30,
+      "n_valid": 0,
+      "median_C": null,
+      "median_coenroll": null,
+      "hit_rate": 0.0,
+      "mean_restricted": 6000.0,
+      "median_seconds": 0.6622461499991914
+    },
+    {
+      "arm": "reforco_uniforme",
+      "n": 30,
+      "n_valid": 0,
+      "median_C": null,
+      "median_coenroll": null,
+      "hit_rate": 0.0,
+      "mean_restricted": 6000.0,
+      "median_seconds": 0.668013050000809
+    },
+    {
+      "arm": "pg_pssr_ridge",
+      "n": 30,
+      "n_valid": 0,
+      "median_C": null,
+      "median_coenroll": null,
+      "hit_rate": 0.0,
+      "mean_restricted": 6000.0,
+      "median_seconds": 0.6693801999990683
+    }
+  ],
+  "elapsed_seconds": 88.30657760000031
+}

@@ -1,0 +1,104 @@
+==========================================================================
+ANALISE ESTATISTICA - metrica primaria de ranqueamento: mae
+==========================================================================
+
+Fallback SARIMA registrado por componente: {'arima': 2322, 'sarima': 1100, 'falha': 238}
+
+### GLOBAL  (n = 3660 componentes, metrica = mae)
+  rank medio (1 = melhor):
+    random_forest      2.633
+    naive              2.725
+    sarima             3.093
+    media_movel        3.246
+    regressao_linear   3.303
+  Friedman: chi2 = 553.59, p = 1.71e-118
+  Nemenyi CD (alpha=0.05) = 0.101  -> diferenca de rank abaixo disso nao e significativa
+  Wilcoxon+Holm: 6 de 10 pares significativos
+    random_forest melhor que regressao_linear: 2390x1270 (0 empates), p_holm = 2.92e-87, r = 0.329
+    random_forest melhor que media_movel: 2316x1344 (0 empates), p_holm = 1.23e-70, r = 0.296
+    naive melhor que regressao_linear: 2258x1402 (0 empates), p_holm = 3.2e-43, r = 0.230
+    naive melhor que sarima: 1590x993 (1077 empates), p_holm = 2.37e-39, r = 0.261
+    random_forest melhor que sarima: 2119x1541 (0 empates), p_holm = 1.01e-36, r = 0.212
+    naive melhor que media_movel: 2069x1490 (101 empates), p_holm = 1.11e-30, r = 0.195
+
+### H1a - historico CURTO  (n = 1721 componentes, metrica = mae)
+  rank medio (1 = melhor):
+    random_forest      2.629
+    naive              2.787
+    media_movel        2.991
+    regressao_linear   3.207
+    sarima             3.386
+  Friedman: chi2 = 264.82, p = 4.17e-56
+  Nemenyi CD (alpha=0.05) = 0.147  -> diferenca de rank abaixo disso nao e significativa
+  Wilcoxon+Holm: 8 de 10 pares significativos
+    naive melhor que sarima: 703x292 (726 empates), p_holm = 3.59e-56, r = 0.505
+    random_forest melhor que sarima: 1084x637 (0 empates), p_holm = 1.85e-42, r = 0.333
+    random_forest melhor que regressao_linear: 1085x636 (0 empates), p_holm = 3.07e-28, r = 0.270
+    random_forest melhor que media_movel: 1014x707 (0 empates), p_holm = 8.98e-20, r = 0.224
+    media_movel melhor que sarima: 1008x676 (37 empates), p_holm = 4.79e-19, r = 0.222
+    naive melhor que regressao_linear: 1007x714 (0 empates), p_holm = 1.1e-14, r = 0.191
+    regressao_linear melhor que sarima: 930x791 (0 empates), p_holm = 1.85e-09, r = 0.150
+    naive melhor que media_movel: 880x777 (64 empates), p_holm = 1.78e-07, r = 0.133
+
+### H1c - historico LONGO  (n = 1939 componentes, metrica = mae)
+  rank medio (1 = melhor):
+    random_forest      2.637
+    naive              2.669
+    sarima             2.833
+    regressao_linear   3.389
+    media_movel        3.472
+  Friedman: chi2 = 504.06, p = 8.87e-108
+  Nemenyi CD (alpha=0.05) = 0.139  -> diferenca de rank abaixo disso nao e significativa
+  Wilcoxon+Holm: 9 de 10 pares significativos
+    random_forest melhor que regressao_linear: 1305x634 (0 empates), p_holm = 6.15e-66, r = 0.393
+    random_forest melhor que media_movel: 1302x637 (0 empates), p_holm = 3.22e-57, r = 0.365
+    naive melhor que regressao_linear: 1251x688 (0 empates), p_holm = 2.74e-31, r = 0.268
+    sarima melhor que media_movel: 1229x701 (9 empates), p_holm = 5.53e-30, r = 0.263
+    naive melhor que media_movel: 1189x713 (37 empates), p_holm = 7.57e-27, r = 0.250
+    sarima melhor que regressao_linear: 1187x752 (0 empates), p_holm = 2.63e-23, r = 0.229
+    random_forest melhor que sarima: 1035x904 (0 empates), p_holm = 0.000389, r = 0.089
+    regressao_linear melhor que media_movel: 1050x889 (0 empates), p_holm = 0.00317, r = 0.074
+    naive melhor que sarima: 887x701 (351 empates), p_holm = 0.00317, r = 0.082
+
+### H1b - autocorrelacao ALTA  (n = 1928 componentes, metrica = mae)
+  rank medio (1 = melhor):
+    naive              2.566
+    random_forest      2.614
+    sarima             2.952
+    regressao_linear   3.376
+    media_movel        3.492
+  Friedman: chi2 = 566.84, p = 2.33e-121
+  Nemenyi CD (alpha=0.05) = 0.139  -> diferenca de rank abaixo disso nao e significativa
+  Wilcoxon+Holm: 10 de 10 pares significativos
+    random_forest melhor que media_movel: 1319x609 (0 empates), p_holm = 2.65e-74, r = 0.418
+    random_forest melhor que regressao_linear: 1305x623 (0 empates), p_holm = 8.88e-72, r = 0.411
+    naive melhor que media_movel: 1225x662 (41 empates), p_holm = 6.02e-45, r = 0.327
+    naive melhor que regressao_linear: 1275x653 (0 empates), p_holm = 1.9e-43, r = 0.318
+    naive melhor que sarima: 854x483 (591 empates), p_holm = 3.69e-24, r = 0.282
+    sarima melhor que media_movel: 1169x741 (18 empates), p_holm = 1.61e-17, r = 0.199
+    random_forest melhor que sarima: 1070x858 (0 empates), p_holm = 2.96e-12, r = 0.163
+    sarima melhor que regressao_linear: 1134x794 (0 empates), p_holm = 3.84e-12, r = 0.162
+    regressao_linear melhor que media_movel: 1062x866 (0 empates), p_holm = 9.85e-06, r = 0.104
+    naive melhor que random_forest: 1022x906 (0 empates), p_holm = 0.0312, r = 0.049
+
+### contraste - autocorrelacao BAIXA  (n = 1732 componentes, metrica = mae)
+  rank medio (1 = melhor):
+    random_forest      2.654
+    naive              2.901
+    media_movel        2.972
+    regressao_linear   3.223
+    sarima             3.251
+  Friedman: chi2 = 171.13, p = 5.98e-36
+  Nemenyi CD (alpha=0.05) = 0.147  -> diferenca de rank abaixo disso nao e significativa
+  Wilcoxon+Holm: 9 de 10 pares significativos
+    random_forest melhor que sarima: 1049x683 (0 empates), p_holm = 4.78e-27, r = 0.264
+    random_forest melhor que regressao_linear: 1085x647 (0 empates), p_holm = 4.22e-22, r = 0.238
+    naive melhor que sarima: 736x510 (486 empates), p_holm = 4.57e-17, r = 0.245
+    media_movel melhor que sarima: 968x736 (28 empates), p_holm = 2.54e-15, r = 0.197
+    random_forest melhor que media_movel: 997x735 (0 empates), p_holm = 1.36e-09, r = 0.152
+    naive melhor que regressao_linear: 983x749 (0 empates), p_holm = 7.69e-07, r = 0.126
+    regressao_linear melhor que sarima: 888x844 (0 empates), p_holm = 7.17e-05, r = 0.103
+    media_movel melhor que regressao_linear: 938x794 (0 empates), p_holm = 0.000202, r = 0.096
+    random_forest melhor que naive: 932x800 (0 empates), p_holm = 0.00605, r = 0.071
+
+Ranks escritos em <pacote>\GeneticAlgorithmsSchedullingProblem-main\data_ufrn\ranks_dos_originais\ranks_mae.csv

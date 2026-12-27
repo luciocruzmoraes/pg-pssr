@@ -1,0 +1,58 @@
+CRITERIOS REGISTRADOS
+  inclusao ................ >= 4 semestres de oferta (spec 5.1)
+  fator C ................. |ACF1| >= 0.2502 (mediana dos computaveis)
+  celula minima por unidade >= 15 componentes nas 4 celulas
+
+  componentes com >=4 semestres ......... 12,462
+  com fator C atribuivel ............... 10,182 (82%)
+  unidades selecionadas ................ 26 de 203
+  componentes na amostra ............... 4,300
+
+BASE DE CADA SERIE (spec 5.3)
+           componentes  com_fator_c      taxa
+base                                         
+anual             5525         4918  0.890136
+semestral         6937         5264  0.758829
+
+  na amostra selecionada:
+base
+anual        2220
+semestral    2080
+
+CELULAS POR UNIDADE SELECIONADA
+                                                             curto_alta  curto_baixa  longo_alta  longo_baixa  total  menor_celula
+unidade_responsavel                                                                                                               
+ESCOLA AGR�COLA DE JUNDIA�                                           88          141         117          106    452            88
+ESCOLA DE M�SICA                                                     67          110          69           70    316            67
+FACULDADE DE CI�NCIAS DA SA�DE DO TRAIRI - FACISA                   137          177          74           56    444            56
+CERES - DEPTO CI�NCIAS EXATAS E APLICADAS                            44           44          38           36    162            36
+DEPARTAMENTO DE PR�TICAS EDUCACIONAIS E CURR�CULO                    40           32          61           45    178            32
+DEPARTAMENTO DE ARTES                                                52           64          32           36    184            32
+INSTITUTO DE QU�MICA                                                 34           31          62           42    169            31
+DEPARTAMENTO DE LETRAS                                               28           37          37           49    151            28
+DEPARTAMENTO DE LINGUAS E LITERATURAS ESTRANGEIRAS MODERNAS          33           27          30           31    121            27
+DEPARTAMENTO DE CI�NCIAS ADMINISTRATIVAS - DEPAD                     26           29          60           25    140            25
+DEPARTAMENTO DE GEOGRAFIA/CCHLA                                      32           24          43           32    131            24
+ESCOLA DE SA�DE                                                      24           78          40           52    194            24
+DEPARTAMENTO DE NUTRI��O                                             42           48          39           23    152            23
+DEPARTAMENTO DE INFORM�TICA E MATEM�TICA APLICADA                    27           34          28           23    112            23
+CERES - DEPARTAMENTO DE GEOGRAFIA                                    19           26          31           26    102            19
+DEPARTAMENTO DE ENGENHARIA CIVIL E AMBIENTAL                         35           21          82           19    157            19
+INSTITUTO METROPOLE DIGITAL                                          33           75          18           29    155            18
+DEPARTAMENTO DE EDUCA��O F�SICA                                      17           21          31           47    116            17
+DEPARTAMENTO DE HIST�RIA                                             16           29          24           19     88            16
+DEPARTAMENTO DE DIREITO - CERES                                      23           19          48           16    106            16
+DEPARTAMENTO DE GEOLOGIA                                             16           35          36           26    113            16
+DEPARTAMENTO DE COMUNICA��O SOCIAL                                   20           16          84           51    171            16
+DEPARTAMENTO DE EDUCA��O - CERES                                     27           32          16           29    104            16
+DEPARTAMENTO DE ESTATISTICA                                          20           15          25           17     77            15
+DEPARTAMENTO DE ECONOMIA - DEPEC                                     20           24          43           15    102            15
+DEPARTAMENTO DE PSICOLOGIA                                           15           16          54           18    103            15
+
+AMOSTRA CONSOLIDADA (B x C)
+regime_serie     alta  baixa
+bloco_historico             
+curto             935   1205
+longo            1222    938
+
+Amostra escrita em <pacote>\GeneticAlgorithmsSchedullingProblem-main\data_ufrn\amostra_reproduzida\amostra_53.csv

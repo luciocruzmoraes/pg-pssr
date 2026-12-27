@@ -1,0 +1,12 @@
+{
+  "verified_runs": 120,
+  "evaluations": 720000,
+  "all_scores_recomputed": true,
+  "all_final_solutions_teacher_feasible": true,
+  "initial_selection_teacher_feasible": false,
+  "exact_search_nodes": 12,
+  "unique_forecast_components": 32,
+  "forecast_MAE": 11.788806766737434,
+  "forecast_RMSE": 15.990022643046878,
+  "data_origin": "Observed UFRN; no fabricated enrollment or synthetic histories"
+}
