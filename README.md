@@ -37,6 +37,7 @@ arquivos gerados nos experimentos.
 | `piloto_resultados.csv` | 120 | Uma execução por linha (configuração × semente) |
 | `piloto_solucoes.csv` | 4.800 | Horário final de cada turma em cada execução (120 × 40) |
 | `piloto_turmas_previsoes.csv` | 40 | Turmas do recorte, com a previsão Ridge e o peso z |
+| `analise_folga_grupos.csv` | 6 | Complemento de 29/12/2026, fora da entrega: resumo da folga por grupo (seção 8) |
 
 Os CSV da Etapa 1 usam UTF-8 com BOM, para abrir corretamente no Excel; os do piloto, UTF-8. O separador de colunas é a vírgula e o
 separador decimal é o **ponto**.
@@ -207,6 +208,13 @@ python -m demanda.analise --amostra $A --resultados $R/resultados_por_componente
 .venv/Scripts/python.exe tmp/revisao/gerar_dados_csv.py
 ```
 
+### Análise da folga (complemento, seção 8; não precisa dos dados brutos)
+
+```powershell
+.venv/Scripts/python.exe analise_folga.py
+.venv/Scripts/python.exe -m unittest discover -s testes -v
+```
+
 ### Reproduzir tudo sem sobrescrever os originais e comparar
 
 ```powershell
@@ -256,6 +264,7 @@ Antes do envio (03/11/2026), o pacote foi executado a partir desta pasta, com o 
 | `logs/3b_analise_resultados_originais.txt` | a mesma análise sobre os resultados originais |
 | `logs/4_piloto.txt` | as 120 execuções (C_p, H e viabilidade) e o resumo por configuração |
 | `logs/5_comparacao.txt` | saída de `comparar.py` e as diferenças máximas da Etapa 1 |
+| `logs/6_folga.txt` | saída de `analise_folga.py` (complemento, seção 8) |
 
 Além disso, o código e os 30 arquivos de entrada do piloto conferem **byte a byte** com os SHA-256
 gravados em `manifesto.json` na rodada original. A integridade de todos os arquivos do pacote pode
@@ -271,6 +280,31 @@ ser conferida por `SHA256SUMS.txt`.
   Por isso a rodada é exploratória (Seção V do texto).
 - No piloto, a coluna `seconds` (tempo de relógio) varia de máquina para máquina. As demais colunas são
   determinísticas.
+
+## 8. Complemento: onde o Random Forest ganha com folga
+
+Análise feita em 29/12/2026, depois do trabalho final, a partir de uma pergunta recebida no LinkedIn:
+o quase empate entre Random Forest (RF) e naïve no rank médio esconde um grupo em que o RF vale a pena?
+
+A folga é quanto o RF errou a menos, em proporção ao naïve: `(MAE naïve − MAE RF) / MAE naïve`. O grupo
+"zigue-zague" reúne os componentes com autocorrelação de defasagem 1 negativa (`acf1 < 0`): em geral,
+um valor alto é seguido de um baixo.
+
+| Grupo | Componentes | RF vence | RF vence com folga ≥ 20% | MAE médio RF | MAE médio naïve |
+|---|---|---|---|---|---|
+| Todos | 3.660 | 50,2% | 33,7% | 14,8 | 16,5 |
+| Zigue-zague | 1.005 | 65,4% | 50,5% | 13,7 | 21,8 |
+| Demais | 2.655 | 44,5% | 27,3% | 15,2 | 14,5 |
+
+Sem o 1% de componentes em que o RF mais ganhou (37), o MAE médio geral quase empata (13,8 contra 14,1),
+mas a vantagem no grupo zigue-zague continua (12,5 contra 16,9).
+
+**Limitações:** a análise é exploratória. O grupo foi definido depois de ver os resultados, sem teste
+estatístico próprio, e o `acf1` usa o histórico completo, inclusive o período de teste. Por isso, ela
+ainda não serve como regra para escolher o modelo; para isso, seria preciso calcular o `acf1` só com o
+treino e avaliar a escolha em dados novos.
+
+Saídas: `CSV_dos_dados/analise_folga_grupos.csv` e `logs/6_folga.txt`.
 
 ## Estrutura
 
@@ -291,5 +325,6 @@ GeneticAlgorithmsSchedullingProblem-main/
 output/ensaio_pg_pssr/                  piloto: código, rodadas diagnósticas e saídas
 output/dados/                           CSV da Etapa 1 gerados para o texto
 tmp/revisao/gerar_dados_csv.py          gera os CSV da Etapa 1
+analise_folga.py  testes/                complemento: folga entre Random Forest e naïve (seção 8)
 baixar_dados.py  reproduzir.ps1  comparar.py  requirements.txt  SHA256SUMS.txt
 ```

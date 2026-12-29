@@ -1,0 +1,9 @@
+Folga minima: 20%. Zigue-zague: acf1 < 0.
+
+     recorte       grupo  componentes  rf_vence_pct  rf_vence_com_folga_pct  mae_medio_rf  mae_medio_naive  mae_mediano_rf  mae_mediano_naive
+    completo       todos         3660        50.219                  33.661        14.805           16.509           9.738               9.50
+    completo zigue_zague         1005        65.373                  50.547        13.735           21.795           9.053              11.50
+    completo      demais         2655        44.482                  27.269        15.210           14.509          10.023               9.00
+sem_extremos       todos         3623        49.710                  32.984        13.847           14.082           9.676               9.25
+sem_extremos zigue_zague          978        64.417                  49.182        12.457           16.912           8.879              11.00
+sem_extremos      demais         2645        44.272                  26.994        14.361           13.035           9.944               9.00
