@@ -26,7 +26,11 @@ export function App() {
         ))}
       </nav>
       <Tela />
-      <footer>Estudo retrospectivo, com dados de dados.ufrn.br. Nenhum horário foi aplicado na universidade.</footer>
+      <footer>
+        Estudo retrospectivo, com dados de dados.ufrn.br. Nenhum horário foi aplicado na universidade.{' '}
+        <a href="https://luciocruzmoraes.github.io/projetos/horarios-de-turmas">Sobre o projeto</a>{' · '}
+        <a href="https://github.com/luciocruzmoraes/pg-pssr">Código</a>
+      </footer>
     </main>
   );
 }

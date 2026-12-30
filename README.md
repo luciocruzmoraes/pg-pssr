@@ -320,7 +320,7 @@ e não precisa dos dados brutos.
 | Previsão | Matrícula prevista e real das 32 disciplinas do piloto |
 | Métodos | Posição média dos 5 métodos da Etapa 1 e o grupo zigue-zague da seção 8 |
 
-Para abrir, com o Node.js 24:
+Abra no navegador: <https://luciocruzmoraes.github.io/pg-pssr/>. Para rodar no seu computador, com o Node.js 24:
 
 ```powershell
 cd interface
