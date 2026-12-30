@@ -74,7 +74,7 @@ separador decimal é o **ponto**.
 | `valid` | Solução viável (H = 0) |
 | `C_p` | Custo curricular: pares em conflito ponderados pelas células curriculares compartilhadas |
 | `H` | Pares de turmas com docente comum e sobreposição de horário |
-| `coenroll_pairs` | Pares de turmas em conflito com alunos em comum (G₀ no texto) |
+| `coenroll_pairs` | Alunos em comum entre turmas no mesmo horário, somados par a par (G₀ no texto). Apesar do nome, não é a contagem de pares |
 | `target`, `hit` | Alvo comum (0,9 × C_p do horário observado = 144) e se foi atingido |
 | `restricted_evaluations` | Consultas até atingir o alvo, ou o orçamento (T_r no texto) |
 | `evaluations` | Orçamento consumido (6.000) |
@@ -306,6 +306,35 @@ treino e avaliar a escolha em dados novos.
 
 Saídas: `CSV_dos_dados/analise_folga_grupos.csv` e `logs/6_folga.txt`.
 
+## 9. Interface
+
+![Aba Resultado da interface, com a comparação das quatro configurações](interface/tela.png)
+
+Uma página em React, na pasta `interface/`, mostra os resultados já gravados. Ela não roda o experimento de novo
+e não precisa dos dados brutos.
+
+| Aba | O que mostra |
+|---|---|
+| Resultado | Alunos em choque e custo curricular das 4 configurações, com o horário real como referência |
+| Horário | A semana das 40 turmas, real ou encontrada em cada uma das 120 execuções, e os choques de cada turma |
+| Previsão | Matrícula prevista e real das 32 disciplinas do piloto |
+| Métodos | Posição média dos 5 métodos da Etapa 1 e o grupo zigue-zague da seção 8 |
+
+Para abrir, com o Node.js 24:
+
+```powershell
+cd interface
+npm ci
+npm run dev
+```
+
+O endereço é <http://localhost:5174>. Os testes, com `npm test`, recalculam o custo das 120 execuções e conferem os
+números com os CSV da entrega. Para refazer `src/dados.json`, use `python interface/preparar_dados.py` na raiz.
+
+**Ao ler os resultados:** o horário real tem 42 alunos em choque, menos que os 77 do PG-PSSR. Os alunos se
+matricularam já conhecendo aquele horário, o que favorece o real nessa medida. No custo curricular, o PG-PSSR tem
+mediana de 120, contra 160 do horário real.
+
 ## Estrutura
 
 ```
@@ -326,5 +355,6 @@ output/ensaio_pg_pssr/                  piloto: código, rodadas diagnósticas e
 output/dados/                           CSV da Etapa 1 gerados para o texto
 tmp/revisao/gerar_dados_csv.py          gera os CSV da Etapa 1
 analise_folga.py  testes/                complemento: folga entre Random Forest e naïve (seção 8)
+interface/                              tela em React com os resultados (seção 9)
 baixar_dados.py  reproduzir.ps1  comparar.py  requirements.txt  SHA256SUMS.txt
 ```
